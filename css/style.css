@@ -78,3 +78,65 @@ footer {
   text-align: center;
   padding: 20px;
 }
+
+.products {
+  max-width: 1000px;
+  margin: 50px auto 0 auto;
+}
+
+.products h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: bold;
+  color: #ed1c24;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin: 8px 0 12px 0;
+}
+
+.card ul {
+  padding-left: 18px;
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #111;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #ed1c24;
+}
