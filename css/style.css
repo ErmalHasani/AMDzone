@@ -11,33 +11,91 @@ body {
 }
 
 header {
-  background-color: #111;
-  color: #fff;
-  padding: 15px 30px;
+  background-color: #14161a;
+  color: #ffffff;
+  padding: 15px 20px;
+}
+
+.header-box {
+  max-width: 1000px;
+  margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.logo h1 {
-  font-size: 24px;
+.logo a {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo a span {
   color: #ed1c24;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
 
 nav ul {
   list-style: none;
   display: flex;
-  gap: 20px;
+  gap: 22px;
 }
 
 nav ul li a {
-  color: #fff;
+  color: #dfe1e4;
   text-decoration: none;
   font-size: 16px;
+  font-weight: bold;
+  padding-bottom: 4px;
+  border-bottom: 3px solid transparent;
 }
 
-nav ul li a:hover {
-  color: #ed1c24;
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffffff;
+  border-bottom: 3px solid #ed1c24;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-login {
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 6px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background-color: #ffffff;
+  color: #14161a;
+}
+
+.btn-register {
+  background-color: #ed1c24;
+  color: #ffffff;
+  border: 2px solid #ed1c24;
+  padding: 6px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.btn-register:hover {
+  background-color: #b9141b;
+  border-color: #b9141b;
 }
 
 main {
