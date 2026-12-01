@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 * {
   margin: 0;
   padding: 0;
@@ -139,4 +140,147 @@ footer {
 
 .btn:hover {
   background-color: #ed1c24;
+=======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #111;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  font-size: 24px;
+  color: #ed1c24;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+main {
+  padding: 40px 20px;
+  min-height: 70vh;
+}
+
+.banner {
+  background-color: #fff;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.banner h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.banner a {
+  display: inline-block;
+  background-color: #ed1c24;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #111;
+  color: #888;
+  text-align: center;
+  padding: 20px;
+}
+
+.products {
+  max-width: 1000px;
+  margin: 50px auto 0 auto;
+}
+
+.products h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: bold;
+  color: #ed1c24;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin: 8px 0 12px 0;
+}
+
+.card ul {
+  padding-left: 18px;
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #111;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #ed1c24;
+>>>>>>> 5b69c068aed019a41194704d18f9a039f7973828
 }
