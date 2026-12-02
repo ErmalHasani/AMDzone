@@ -352,6 +352,48 @@ main {
   background-color: #ed1c24;
 }
 
+.support-section {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.support-main h2 {
+  font-size: 24px;
+  margin-bottom: 18px;
+  color: #14161a;
+}
+
+.driver-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+}
+
+.driver-table th,
+.driver-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.driver-table th {
+  background-color: #14161a;
+  color: #ffffff;
+}
+
+.driver-table tr:hover td {
+  background-color: #f9f9f9;
+}
+
+.note {
+  font-size: 14px;
+  color: #666;
+}
+
 .news-section {
   background-color: #14161a;
   color: #ffffff;
