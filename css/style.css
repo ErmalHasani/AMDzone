@@ -341,6 +341,26 @@ main {
   margin-bottom: 15px;
 }
 
+.card-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-buy {
+  display: inline-block;
+  background-color: #ed1c24;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-buy:hover {
+  background-color: #b9141b;
+}
+
 .btn {
   display: inline-block;
   background-color: #111;
