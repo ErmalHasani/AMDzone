@@ -361,7 +361,7 @@ main {
   padding: 0 20px;
 }
 
-.support-main h2 {
+.support-section h2 {
   font-size: 24px;
   margin-bottom: 18px;
   color: #14161a;
@@ -371,7 +371,7 @@ main {
   width: 100%;
   border-collapse: collapse;
   background-color: #ffffff;
-  border: 1px solid #ddd;
+  border: 1px solid #ccc;
   margin-bottom: 12px;
 }
 
@@ -379,7 +379,7 @@ main {
 .driver-table td {
   padding: 12px 15px;
   text-align: left;
-  border-bottom: 1px solid #ddd;
+  border: 1px solid #ddd;
   font-size: 15px;
 }
 
@@ -388,13 +388,80 @@ main {
   color: #ffffff;
 }
 
-.driver-table tr:hover td {
-  background-color: #f9f9f9;
-}
-
 .note {
   font-size: 14px;
   color: #666;
+}
+
+.faq-box {
+  margin-top: 40px;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+.faq-item h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+  color: #14161a;
+}
+
+.faq-item p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.help-box {
+  margin-top: 30px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+.help-box h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.help-box p {
+  font-size: 15px;
+  color: #555;
+}
+
+.help-box a {
+  color: #ed1c24;
+  font-weight: bold;
+}
+
+.news-page {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.article-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-left: 4px solid #ed1c24;
+  padding: 22px 25px;
+  margin-bottom: 20px;
+}
+
+.article-card h3 {
+  font-size: 22px;
+  margin: 8px 0 10px 0;
+  color: #14161a;
+}
+
+.article-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
 }
 
 .auth-section {
