@@ -172,6 +172,29 @@ main {
   font-weight: bold;
 }
 
+.page-header {
+  background-color: #14161a;
+  color: #ffffff;
+  padding: 45px 20px;
+  border-top: 1px solid #2a2d34;
+  border-bottom: 4px solid #ed1c24;
+}
+
+.page-header-box {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page-header h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #c4c7cc;
+  font-size: 16px;
+}
+
 .why-amd {
   background-color: #ffffff;
   padding: 55px 20px;
@@ -256,6 +279,7 @@ main {
 
 .cards {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
@@ -264,6 +288,7 @@ main {
   border: 1px solid #ddd;
   border-radius: 8px;
   flex: 1;
+  min-width: 280px;
   overflow: hidden;
 }
 
