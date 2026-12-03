@@ -747,3 +747,12 @@ footer {
   font-size: 14px;
   color: #b5b8bd;
 }
+.soon {
+  display: flex;
+  color: red;
+  width: 100%;
+  flex-wrap: wrap;
+  padding: 200px 10px;
+  justify-content: center;
+  align-items: center;
+}
