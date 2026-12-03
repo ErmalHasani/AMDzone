@@ -759,11 +759,14 @@ footer {
   color: #b5b8bd;
 }
 .soon {
+  min-height: 65vh;
   display: flex;
-  color: red;
-  width: 100%;
-  flex-wrap: wrap;
-  padding: 200px 10px;
   justify-content: center;
   align-items: center;
+  font-size: 54px;
+  font-weight: bold;
+  letter-spacing: 8px;
+  color: #14161a;
+  text-decoration: underline;
+  text-decoration-color: #ed1c24;
 }
