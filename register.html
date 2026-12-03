@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | AMDzone</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-box">
+      <div class="logo">
+        <a href="index.html">AMD<span>zone</span></a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="forum.html">Forum</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+          <a href="login.html" class="btn-login">Login</a>
+          <a href="register.html" class="btn-register">Register</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <div class="form-card">
+        <h2 class="form-title">Register</h2>
+
+        <form action="" method="post">
+          <fieldset>
+            <legend>Account details</legend>
+
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="surname">Surname</label>
+                <input type="text" id="surname" name="surname" placeholder="Your surname" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+
+            <div class="check-row">
+              <input type="checkbox" id="remember" name="remember" checked>
+              <label for="remember">Remember me</label>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn-submit">Sign in</button>
+        </form>
+
+        <p class="form-switch">Already have an account. <a href="login.html">Log in</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>AMDzone</h3>
+        <p>A student project about AMD processors, graphics cards, drivers and news.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="forum.html">Forum</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Account</h3>
+        <ul>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Educational project for University UBT. Not affiliated with or endorsed by AMD. Product names belong to their owners. All prices and news are sample content.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
