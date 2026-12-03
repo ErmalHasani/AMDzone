@@ -85,6 +85,11 @@ nav ul li a.active {
   color: #14161a;
 }
 
+.form-title{
+  text-align: center;
+  padding: 5px;
+}
+
 .btn-register {
   background-color: #ed1c24;
   color: #ffffff;
@@ -343,7 +348,10 @@ main {
 
 .card-buttons {
   display: flex;
+  text-align: center; 
   gap: 10px;
+  width: 350px;
+  height: 30px;
 }
 
 .btn-buy {
@@ -355,6 +363,7 @@ main {
   border-radius: 4px;
   font-size: 14px;
   font-weight: bold;
+  width: auto;
 }
 
 .btn-buy:hover {
@@ -497,7 +506,7 @@ main {
   border: 1px solid #ddd;
   border-top: 5px solid #ed1c24;
   border-radius: 6px;
-  padding: 35px;
+  padding: 25px;
 }
 
 .form-card h2 {
