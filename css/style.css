@@ -348,10 +348,12 @@ main {
 
 .card-buttons {
   display: flex;
-  text-align: center; 
   gap: 10px;
-  width: 350px;
-  height: 30px;
+}
+
+.card-buttons a {
+  width: 50%;
+  text-align: center;
 }
 
 .btn-buy {
