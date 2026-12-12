@@ -2,8 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Login | AMDzone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forum | AMDzone</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
 
@@ -13,7 +15,9 @@
         <a href="index.html">AMD<span>zone</span></a>
       </div>
 
-      <nav>
+      <button type="button" class="menu-btn" id="menu-btn">&#9776;</button>
+
+      <nav id="main-nav">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="products.html">Products</a></li>
@@ -31,7 +35,16 @@
   </header>
 
   <main>
-    <h3 class="soon">COMING SOON</h3>
+    <section class="page-header">
+      <div class="page-header-box">
+        <h2>Forum</h2>
+        <p>Community discussions about AMD processors, graphics cards, and PC builds.</p>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="soon">COMING SOON</h3>
+    </section>
   </main>
 
   <footer>
@@ -66,5 +79,6 @@
     </div>
   </footer>
 
+  <script src="js/nav.js"></script>
 </body>
 </html>
