@@ -503,12 +503,12 @@ main {
 
 .form-card {
   width: 100%;
-  max-width: 450px;
+  max-width: 480px;
   background-color: #ffffff;
   border: 1px solid #ddd;
   border-top: 5px solid #ed1c24;
   border-radius: 6px;
-  padding: 25px;
+  padding: 30px;
 }
 
 .form-card h2 {
@@ -518,9 +518,10 @@ main {
 }
 
 .form-desc {
+  text-align: center;
   font-size: 15px;
   color: #666;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
   line-height: 1.5;
 }
 
@@ -549,18 +550,57 @@ main {
   margin-bottom: 6px;
   color: #14161a;
 }
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-.form-group input {
+.form-row .form-group {
+  flex: 1;
+  min-width: 170px;
+}
+
+.form-group input,
+.form-group select {
   width: 100%;
   padding: 10px 12px;
   font-size: 15px;
   border: 1px solid #ccc;
   border-radius: 4px;
+  background-color: #ffffff;
+  color: #333;
 }
 
-.form-group input:focus {
+.form-group input:focus,
+.form-group select:focus {
   outline: none;
   border-color: #14161a;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  padding-top: 4px;
+}
+
+.form-group label.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: normal;
+  color: #333;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"],
+.check-row input[type="checkbox"] {
+  width: auto;
+  padding: 0;
+  accent-color: #ed1c24;
+  cursor: pointer;
 }
 
 .check-row {
